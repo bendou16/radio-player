@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">网络电台</string>
+    <string name="station_count">共 %1$d 台</string>
+    <string name="no_station">未选择电台</string>
+    <string name="now_playing">正在播放：%1$s</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="stop">停止</string>
+    <string name="refresh">刷新</string>
+    <string name="loading">加载中…</string>
+    <string name="load_failed">加载失败，请检查网络后点刷新重试</string>
+    <string name="empty">服务器暂无电台</string>
+    <string name="channel_name">电台播放</string>
+    <string name="notification_title">网络电台</string>
+</resources>
