@@ -1,0 +1,35 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.radioplayer'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.radioplayer"
+        minSdk 21          // Android 5.0
+        targetSdk 27       // Android 8.1，避免新版明文 HTTP 限制
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ".debug"
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Media3 1.2.1 最低支持 API 19，覆盖 Android 5-8
+    implementation 'androidx.media3:media3-exoplayer:1.2.1'
+}
